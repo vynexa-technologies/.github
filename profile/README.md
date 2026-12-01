@@ -1,48 +1,27 @@
-# Vynexa Technologies — Company Project
+# Vynexa Technologies
 
-Parent company of the Bangladesh-focused product portfolio (BariHisab, Nimontron, Addaghor, Songsar).
-Tagline: **Where Vision Becomes Technology.**
+**Where Vision Becomes Technology.**
 
-> Status: **Plan final** (2026-11-30). Name confirmed: Vynexa Technologies. Domain not chosen yet (`vynexa.com` is taken). Next: brand assets, then website.
+Vynexa Technologies is a technology product studio from Bangladesh. We build practical software products: Bangla-first, mobile-first, and made to be relied on.
 
-## What this project covers
-- Company plan (positioning, business model, roadmap)
-- Brand identity (logo, colours, typography, voice)
-- Company website
-- Digital infrastructure (domain, email, GitHub, Notion, social, security)
+## Products
 
-## Folder layout
-| Path | Contents |
-|---|---|
-| `.docs/DECISIONS.md` | Status, open decisions, what is final — start here |
-| `.docs/Vynexa_Technologies_Brand_BRD.md` | Brand requirements |
-| `.docs/Vynexa_Technologies_Company_Blueprint.md` | Business strategy and roadmap |
-| `.docs/Vynexa_Technologies_Digital_Infrastructure_Plan.md` | Infrastructure setup plan |
-| `files/` | Raw logo PNGs (originals, do not overwrite) |
-| `brand/` | Final brand assets (created later) |
-| `website/` | Website source (created after plan is final) |
-| `CLAUDE.md` / `AGENTS.md` | Instructions for AI agents |
-| `.claude/agents/` | Claude Code subagents |
+| Product | What it is | Status |
+|---|---|---|
+| **BariHisab** | Rent and property management for landlords and property managers | Idea |
+| **Nimontron** | Bangla invitation cards for weddings, akika, milad and birthdays | Idea |
+| **Addaghor** | Bangla entertainment platform: quizzes and shareable cards | Idea |
+| **Songsar** | Household organiser for bills, budgets and warranties | On hold |
 
-## Phases
-0. **Finalize plan** — done 2026-11-30.
-1. **Brand assets** — vector logo, icon, favicon, colour/typography tokens. *(current)*
-2. **Infrastructure** — domain, email, GitHub org, Notion, LinkedIn/Facebook (after name clearance).
-3. **Website** — Astro, English + Bangla. Home, Products, Services, About, Insights, Contact, Legal.
-4. **Launch review** — brand check, accuracy check, security check.
+Each product keeps its own name and brand.
 
-## Working with AI agents
-Open this `company/` folder as the workspace in Claude Code (or any agent that reads `AGENTS.md`). The agent reads `CLAUDE.md` / `AGENTS.md` automatically.
+## How we work
 
-Subagents available in Claude Code:
-- `plan-finalizer` — resolve open decisions and conflicts
-- `brand-guardian` — check output against the brand rules
-- `website-builder` — build the site (after plan is final)
-- `infra-planner` — domain/email/GitHub/social checklists
+- **Build with purpose:** solve a real problem; no technology for its own sake.
+- **Engineering quality:** maintainable code, tests and clear documentation.
+- **Trust and security:** respect for user data, privacy and transparency.
+- **Clarity:** products that are easy to understand and use.
 
-Example prompts:
-- "plan-finalizer diye DECISIONS.md er open item gula ekta ekta kore resolve koro"
-- "brand-guardian diye website/index.html review koro"
+## Contact
 
-## Local preview
-Website (once built): `cd website && npm run dev` → `http://localhost:4321/`. Static build: `npm run build` → `website/dist/`.
+Website and contact details are coming soon.
